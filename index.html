@@ -1,168 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anagen Boost</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anagen Boost | Hair Serum Launching Spring 2027</title>
+<meta name="description" content="A new ritual in scalp care. Join the Anagen Boost waitlist to hear when our hair serum launches in spring 2027.">
+<link rel="canonical" href="https://anagenboost.com/">
+<meta property="og:title" content="Anagen Boost | Spring 2027">
+<meta property="og:description" content="A new ritual in scalp care. Join the waitlist.">
+<meta property="og:image" content="https://anagenboost.com/poster.jpg">
+<meta property="og:url" content="https://anagenboost.com/">
 <style>
-body {
-    margin: 0;
-    padding: 0;
-    background: #f8f8f8;
-    font-family: 'Inter', sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-    text-align: center;
-    color: #111;
-}
-
-.container {
-    max-width: 600px;
-    padding: 40px;
-}
-
-img {
-    max-width: 300px;
-    margin-bottom: 40px;
-}
-
-.launch {
-    font-size: 13px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: #777;
-    margin-bottom: 20px;
-}
-
-h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 34px;
-    margin-bottom: 10px;
-    letter-spacing: 1px;
-}
-
-p {
-    font-size: 16px;
-    color: #555;
-    margin-bottom: 30px;
-}
-
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    align-items: center;
-}
-
-input {
-    padding: 12px;
-    width: 260px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 14px;
-}
-
-button {
-    padding: 12px 20px;
-    background: #111;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 14px;
-    width: 260px;
-}
-
-button:hover {
-    opacity: 0.9;
-}
-
-#msg {
-    margin-top: 15px;
-    font-size: 14px;
-    color: #666;
-}
-
-.footer {
-    font-size: 13px;
-    color: #888;
-    margin-top: 40px;
+*{box-sizing:border-box}
+body{margin:0;background:#45372c;color:#fffaf1;font:16px/1.5 Arial,sans-serif}
+main{min-height:100svh;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:0 5%;overflow:hidden}
+video,main:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+video{z-index:-2;object-position:50% 26%}
+main:before{content:"";z-index:-1;background:linear-gradient(90deg,#131715a8,transparent 75%),linear-gradient(#1317158c,transparent 24%,transparent 68%,#24180d73)}
+header,footer,.controls,button,form{display:flex;align-items:center;gap:16px}
+header,footer{justify-content:space-between}
+header{justify-content:center;height:132px;border-bottom:1px solid #ffffff4d;position:relative}
+.brand{width:clamp(184px,16vw,232px);height:auto;filter:drop-shadow(0 1px 5px #28120742)}
+.season{font:500 13px Arial;letter-spacing:.19em;text-transform:uppercase}
+section{margin:7vh 0 7vh 4%;max-width:650px}
+h1{font:400 clamp(68px,7.5vw,130px)/.96 'Times New Roman',serif;letter-spacing:-.052em;margin:24px 0}
+h1 i{font-weight:400}
+p{font-size:clamp(16px,1.24vw,20px);margin:0 0 28px}
+form{width:min(100%,490px);border-bottom:1px solid #fffaf1;gap:6px;padding-bottom:9px}
+input,button{background:none;color:inherit;font:inherit;border:0;border-radius:0}
+input{flex:1;min-width:0;padding:12px 0}
+input::placeholder{color:#fffaf1df}
+button{cursor:pointer;padding:10px 0;white-space:nowrap;font-size:14px;gap:12px}
+button:hover,a:hover{opacity:.76}
+form button{font-size:16px}
+button span{font-size:23px;line-height:1}
+footer{min-height:92px;font-size:13px}
+a{color:inherit;text-underline-offset:4px}
+#motion{height:43px;width:43px;border:1px solid #fff9;justify-content:center;border-radius:100%}
+svg{width:18px;fill:none;stroke:currentColor;stroke-width:1.5}
+#status{max-width:460px;font-size:14px;margin:12px 0 0}
+#status:empty{display:none}
+@media(max-width:740px){
+main{padding:0 6%}
+main:before{background:linear-gradient(#16090352,transparent 24%,#1416119e 62%,#1e1007b5)}
+header{height:106px}
+.brand{width:166px}
+section{margin:clamp(180px,31svh,400px) 0 6vh}
+h1{font-size:clamp(54px,13.8vw,84px);margin:17px 0}
+p{max-width:340px;margin-bottom:18px}
+.season{font-size:12px}
+form button,footer button{font-size:14px;gap:6px}
+footer{min-height:76px;gap:10px}
+.controls{gap:12px}
 }
 </style>
 </head>
-
-<body>
-
-<div class="container">
-
-    <img src="logo.png" alt="Anagen Boost Logo">
-
-    <div class="launch">Launching Spring 2027</div>
-
-    <h1>Elevated Hair Wellness</h1>
-
-    <p>Join the exclusive waitlist and be the first to experience Anagen Boost.</p>
-
-    <form id="waitlistForm">
-        <input id="name" type="text" placeholder="Full Name" required>
-        <input id="email" type="email" placeholder="Email Address" required>
-        <input id="phone" type="tel" placeholder="Phone Number (optional)">
-        <button type="submit" id="btn">Join the Waitlist</button>
-    </form>
-
-    <p id="msg"></p>
-
-    <div class="footer">
-  © 2026 Anagen Boost, LLC | 
-  <a href="privacy.html" style="color:#888; text-decoration:none;">Privacy Policy</a>
-</div>
-
-
-</div>
-
+<body><main>
+<video muted playsinline loop preload="auto" poster="poster.jpg" aria-hidden="true"><source media="(max-aspect-ratio: 3/4)" src="portrait.mp4" type="video/mp4"><source src="beach.mp4" type="video/mp4"></video>
+<header><img class="brand" src="brand.svg" alt="Anagen Boost"></header>
+<section>
+<div class="season">Launching Spring 2027</div>
+<h1>A new ritual<br>in <i>scalp care.</i></h1>
+<p>Be the first to know when our hair serum launches.</p>
+<form method="post" id="waitlistForm"><input id="email" maxlength="254" required type="email" autocomplete="email" aria-label="Email address" placeholder="Email address"><button type="submit">Join the waitlist <span aria-hidden="true">→</span></button></form>
+<div id="status" role="status"></div>
+<noscript>Email <a href="mailto:admin@anagenboost.com?subject=Join%20the%20waitlist">admin@anagenboost.com</a> to join the waitlist.</noscript>
+</section>
+<footer><a href="https://anagenboost.com/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+<div class="controls">
+<button id="motion" aria-label="Pause motion"></button></div></footer>
+</main>
 <script>
+const get=s=>document.querySelector(s), video=get('video'),statusEl=get('#status'),motion=get('#motion');
+function paint(){
+ const paused=video.paused;
+ motion.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(paused?'M7 4L20 12 7 20Z':'M9 5v14M15 5v14')+'"/></svg>';
+ motion.setAttribute('aria-label',paused?'Play motion':'Pause motion');
+ }
+video.muted=true;
+const play=()=>video.play().catch(paint);
+video.onplay=video.onpause=paint;
+motion.onclick=()=>video.paused?play():video.pause();
+paint();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) play();
 const scriptURL = "https://script.google.com/macros/s/AKfycbxUxyTqE6KP23l1-Py7A8qgbsPeW9OqqBBHtc_aoCnCpZRFD0JV-oAIzTIjqx_bOKMw7g/exec";
-
-const form = document.getElementById("waitlistForm");
-const nameInput = document.getElementById("name");
-const emailInput = document.getElementById("email");
-const phoneInput = document.getElementById("phone");
-const btn = document.getElementById("btn");
-const msg = document.getElementById("msg");
-
-form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    btn.disabled = true;
-    msg.textContent = "Submitting...";
-
-    try {
-        await fetch(scriptURL, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "text/plain;charset=utf-8" },
-            body: JSON.stringify({
-                name: nameInput.value.trim(),
-                email: emailInput.value.trim(),
-                phone: phoneInput.value.trim(),
-                source: window.location.hostname
-            })
-        });
-
-        msg.textContent = "You're officially on the list. Welcome.";
-        form.reset();
-
-    } catch (err) {
-        msg.textContent = "Network error. Please try again.";
-    } finally {
-        btn.disabled = false;
-    }
+const form = get('#waitlistForm'), email = get('#email'), submit = get('form button');
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (submit.disabled) return;
+  submit.disabled = true;
+  email.readOnly = true;
+  statusEl.textContent = 'Sending…';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const response = await fetch(scriptURL, {
+      method: 'POST', mode: 'no-cors', credentials: 'omit',
+      headers: {'Content-Type': 'text/plain;charset=utf-8'},
+      body: JSON.stringify({name:'', email:email.value.trim(), phone:'', source:location.hostname}),
+      signal: controller.signal
+    });
+    if (response.type !== 'opaque' && !response.ok) throw new Error('Request failed');
+    statusEl.textContent = 'Thank you. Your waitlist request has been sent.';
+    form.reset();
+  } catch {
+    statusEl.innerHTML = 'We couldn’t confirm delivery. Please try again or email <a href="mailto:admin@anagenboost.com?subject=Join%20the%20waitlist">admin@anagenboost.com</a>.';
+  } finally {
+    clearTimeout(timer);
+    submit.disabled = false;
+    email.readOnly = false;
+  }
 });
 </script>
-
-</body>
-</html>
+</body></html>

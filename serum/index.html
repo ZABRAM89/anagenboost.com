@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hair Density Serum | anagen boost™</title>
-<meta name="description" content="Hair Density Serum. Multi-Active Scalp Care. A water-based daily serum launching Spring 2027. Join the anagen boost waitlist.">
+<meta name="description" content="Hair Density Serum. Multi-Active Scalp Care. A leave-in scalp serum with Capixyl, Redensyl, Greyverse, caffeine liposomes, and two forms of hyaluronic acid. Launching Spring 2027.">
 <link rel="canonical" href="https://anagenboost.com/serum/">
 <meta property="og:title" content="Hair Density Serum | anagen boost™">
 <meta property="og:description" content="a little more care for your hair, starting at your scalp. Launching Spring 2027.">
@@ -92,11 +92,10 @@ p{margin:0 0 16px}
 .launch{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .summary-title{font:400 clamp(22px,3.4vw,30px)/1.2 'Times New Roman',Times,serif;margin:0 0 12px}
 .highlights{
-  display:flex;flex-wrap:wrap;gap:8px 0;margin:22px 0 26px;padding:0;list-style:none;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:22px 0 26px;padding:0;list-style:none;
   font-size:13px;letter-spacing:.04em;
 }
-.highlights li{padding:0 12px;border-left:1px solid var(--gold);white-space:nowrap}
-.highlights li:first-child{padding-left:0;border-left:0}
+.highlights li{padding:0 0 0 12px;border-left:1px solid var(--gold)}
 .waitlist-note{margin:12px 0 0;font-size:14px;color:var(--muted)}
 form.waitlist-form{
   display:flex;align-items:center;gap:8px;width:min(100%,490px);
@@ -138,6 +137,18 @@ button span{font-size:20px;line-height:1}
 .ritual-media img{width:100%;height:100%;object-fit:cover;object-position:68% 32%}
 .ingredients{display:grid;gap:24px;margin-bottom:36px}
 .ingredient{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.science{
+  display:grid;gap:22px;margin:0 0 36px;
+}
+.science-card{
+  background:var(--cream);border:1px solid var(--line);padding:22px 20px;
+}
+.science-card h3{margin-bottom:10px}
+.science-card p:last-child,.science-card ul{margin-bottom:0}
+.science-card ul{
+  margin:0;padding-left:18px;color:var(--muted);
+}
+.science-card li{margin:0 0 8px}
 .full-list{
   background:var(--cream);border:1px solid var(--line);padding:22px 20px;margin:0 0 16px;
 }
@@ -215,12 +226,12 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="launch">Launching Spring 2027</div>
         </div>
         <p class="summary-title">a little more care for your hair, starting at your scalp.</p>
-        <p class="lede">A water-based daily serum formulated with peptides, caffeine, and two forms of hyaluronic acid. It supports fuller, thicker, healthier-looking hair and helps reduce breakage.</p>
+        <p class="lede">A water-based daily serum applied to the scalp, not the lengths. Lecithin and phospholipids form liposomes that carry caffeine and other actives toward the scalp. Capixyl supports the proteins that help anchor hair. Redensyl brings larch, green tea, glycine, and zinc. Greyverse is the peptide used for hair pigment. Two forms of hyaluronic acid help hold water in the hair and on the scalp. It supports fuller, thicker, healthier-looking hair and helps reduce breakage.</p>
         <ul class="highlights">
           <li>Fuller-looking hair</li>
-          <li>Hydrated-feeling scalp</li>
-          <li>Helps reduce breakage</li>
-          <li>No rinsing</li>
+          <li>Supports hair anchoring</li>
+          <li>Care for grey hair</li>
+          <li>Liposome scalp delivery</li>
         </ul>
         <form class="waitlist-form" method="post">
           <input maxlength="254" required type="email" autocomplete="email" aria-label="Email address" placeholder="Email address">
@@ -244,28 +255,28 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 20c0-6 1.5-10 4-14 2.5 4 4 8 4 14"/><path d="M6 20c.4-4 1.4-7.2 3-10"/><path d="M18 20c-.4-4-1.4-7.2-3-10"/></svg></div>
           <div>
             <h3>fuller-looking hair</h3>
-            <p>Formulated with peptides and red clover extract for hair that looks fuller and thicker.</p>
+            <p>Capixyl pairs the peptide acetyl tetrapeptide-3, lysine-glycine-histidine-lysine, with red clover extract. The peptide supports the collagen and laminin proteins that help hair stay anchored, for hair that looks fuller and thicker.</p>
           </div>
         </article>
         <article class="benefit">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3.5 4.2 6 7.4 6 10.2A6 6 0 1 1 6 13.2C6 10.4 8.5 7.2 12 3z"/></svg></div>
           <div>
-            <h3>a hydrated, comfortable scalp</h3>
-            <p>Glycerin and two forms of hyaluronic acid help moisturize the scalp.</p>
+            <h3>care for grey hair</h3>
+            <p>Greyverse, palmitoyl tetrapeptide-20 amide, is a four-amino-acid peptide used to support the natural pigment process in the hair bulb, where melanin gives hair its color.</p>
           </div>
         </article>
         <article class="benefit">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16"/><path d="M8 8c2 1.2 6 1.2 8 0"/><path d="M7 16c2.4-1.4 7.6-1.4 10 0"/></svg></div>
           <div>
             <h3>care against breakage</h3>
-            <p>Hyaluronate and rice ferment help hair feel smoother and more flexible, supporting care that helps reduce breakage.</p>
+            <p>High-weight hyaluronic acid smooths the hair surface. Hydrolyzed, lower-weight hyaluronic acid can move into the hair. Rice ferment, glycine, and zinc support hair that feels stronger and helps reduce breakage.</p>
           </div>
         </article>
         <article class="benefit">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
           <div>
-            <h3>an easy everyday step</h3>
-            <p>Apply once a day and leave it in. No extra rinse to work into your routine.</p>
+            <h3>liposome scalp delivery</h3>
+            <p>Lecithin and phospholipids form tiny spheres that resemble the scalp’s own cell membranes, helping carry caffeine and other actives across the skin barrier and keep them in contact with the scalp.</p>
           </div>
         </article>
       </div>
@@ -290,14 +301,14 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="num">02</div>
           <div>
             <h3>apply</h3>
-            <p>Use the dropper to apply 1 to 2 droppers directly to your scalp.</p>
+            <p>Use the dropper to apply 1 to 2 droppers directly to your scalp, where the hair meets the skin.</p>
           </div>
         </article>
         <article class="step">
           <div class="num">03</div>
           <div>
             <h3>massage and leave in</h3>
-            <p>Gently massage the serum into areas of concern. Don't rinse. Repeat daily.</p>
+            <p>Gently massage so the serum spreads across the scalp and around the hair. Don't rinse. Repeat daily.</p>
           </div>
         </article>
       </div>
@@ -311,24 +322,85 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">Inside the bottle</p>
-        <h2>your ingredients, explained simply.</h2>
+        <h2>the science in the bottle, explained.</h2>
+        <p class="lede">Each complex below is described from the ingredient literature: what it is, where it acts, and why it is in a leave-in scalp serum.</p>
+      </div>
+      <div class="science">
+        <article class="science-card">
+          <h3>the scalp, the follicle, and the hair</h3>
+          <p>The scalp is skin. Its outer layer, the stratum corneum, is a barrier. Each hair sits in a follicle, a small cavity that reaches into the skin. At the base of the follicle is the bulb. Keratinocytes in the bulb divide and fill with keratin, the hard protein that becomes the hair shaft. Melanocytes in the bulb make melanin and pass it to those cells. That melanin sits in the cortex, the middle of the hair, and gives hair its color.</p>
+          <p>Around the follicle is the dermal papilla, a cluster of fibroblasts wrapped in an extracellular matrix. That matrix is rich in collagen and anchoring proteins such as laminin. Those proteins help hold the hair in the scalp. Higher in the follicle is the bulge, where hair-follicle stem cells live. The visible hair is the shaft: keratinized cells, with a cuticle on the outside and the cortex inside.</p>
+        </article>
+        <article class="science-card">
+          <h3>how the serum is delivered into the scalp</h3>
+          <p>A water-based active can sit on the scalp barrier and evaporate. This formula uses liposomes to carry ingredients past that first barrier. A liposome is a microscopic sphere with a water center and a phospholipid wall. Phospholipids have a water-loving head and oil-loving tails, the same kind of wall human cell membranes use. Because the wall resembles scalp cells, the liposome can meet the skin more closely than a free ingredient and help carry its contents toward the scalp and the hair follicle.</p>
+          <p>Lecithin supplies those phospholipids. In water, they organize into liposomes that hold and protect the actives. The literature describes this as a reservoir in the skin that can release ingredients over time, instead of leaving them only on the surface. Caffeine in this serum is supplied as a caffeine liposome: water, phospholipids, and caffeine. Massage spreads the leave-in serum across the scalp and around the opening of each follicle. It is not rinsed off, so contact continues after application.</p>
+        </article>
+        <article class="science-card" id="peptides">
+          <h3>the two peptides in this serum</h3>
+          <p>Amino acids are the units that build proteins. Hair keratin is built from amino acids. A peptide is a short chain of those amino acids. This serum uses two peptides, each with four amino acids, and one free amino acid, glycine.</p>
+          <ul>
+            <li><strong>Acetyl tetrapeptide-3</strong> is the Capixyl peptide. Its four amino acids are lysine, glycine, histidine, and lysine, written Ac-Lys-Gly-His-Lys. The acetyl group helps the peptide stay stable. It contains the GHK motif, glycine-histidine-lysine, related to the matrix protein SPARC. Its job is anchoring: it supports the collagen and laminin proteins that help hold hair in the follicle.</li>
+            <li><strong>Palmitoyl tetrapeptide-20 amide</strong> is the Greyverse peptide. Its four amino acids are histidine, phenylalanine, arginine, and tryptophan, written Pal-His-Phe-Arg-Trp. Palmitic acid, a fatty acid, is attached so the peptide can meet the scalp more easily. Its job is pigment: it mimics the active part of alpha-MSH and binds the MC1-R receptor on the melanocyte, the cell that makes melanin.</li>
+            <li><strong>Glycine</strong> is not a peptide. It is one amino acid, used with Redensyl, and it is one of the main amino acids in hair proteins.</li>
+          </ul>
+        </article>
+        <article class="science-card" id="capixyl">
+          <h3>Capixyl: the peptide, the red clover, and how hair is anchored</h3>
+          <p>Capixyl is two ingredients working as one complex: the peptide acetyl tetrapeptide-3, and Trifolium Pratense (Clover) Flower Extract. The Capixyl literature lists the complex as butylene glycol, water, dextran, acetyl tetrapeptide-3, and red clover flower extract. Dextran is the carrier. The peptide and the clover are the actives.</p>
+          <p>The peptide does the anchoring work. Each hair sits in a follicle. Around that follicle, dermal papilla cells build an extracellular matrix, a supporting mesh of proteins. Laminin helps attach the hair to the dermal papilla. Collagen VII and collagen XVII help hold the follicle structure together. Collagen III supports the matrix around the dermal papilla. Acetyl tetrapeptide-3 is a biomimetic peptide: it is designed to support that same matrix remodeling. When those anchoring proteins are supported, hair stays better held in the scalp and looks fuller and thicker.</p>
+          <p>The red clover does the scalp-comfort work. The flower extract is rich in biochanin A, a flavonoid with antioxidant and soothing properties. The Capixyl literature pairs that clover with the peptide so the follicle has both matrix support and a calmer scalp environment, including a lower inflammatory signal, IL-8, around the follicle.</p>
+        </article>
+        <article class="science-card">
+          <h3>Redensyl: larch, green tea, glycine, and zinc</h3>
+          <p>Redensyl is four parts working together. DHQG, dihydroquercetin-glucoside, comes from larch wood and is made more water-friendly by glycosylation. The literature places DHQG at the bulge, where hair-follicle stem cells live, and at the dermal papilla, which nourishes the follicle. EGCG2, epigallocatechin-gallate-glucoside, comes from green tea leaves. It is used as an antioxidant and to calm the scalp, including the IL-8 signal linked with scalp irritation.</p>
+          <p>Glycine is one of the top amino acids in hair. Keratin-associated proteins are rich in glycine and tyrosine, or in cysteine. Zinc helps cystine, a sulfur amino acid, become part of hair protein, which supports a stronger-looking hair shaft. Together, larch, green tea, glycine, and zinc are included for the follicle environment, a calmer scalp, and hair that looks denser and healthier.</p>
+        </article>
+        <article class="science-card">
+          <h3>Greyverse: why hair turns grey, and how pigment works</h3>
+          <p>Hair color comes from melanin. Eumelanin gives black and brown shades. Pheomelanin gives red and yellow shades. Melanocytes in the bulb make melanin and transfer it to keratinocytes as the hair is formed. Grey hair is a gradual loss of that melanin. The literature links greying with more oxidative stress in the bulb, more hydrogen peroxide, lower catalase activity, fewer working melanocytes, less melanin made in each cell, and less melanin transferred into the hair.</p>
+          <p>Greyverse is palmitoyl tetrapeptide-20 amide: histidine, phenylalanine, arginine, and tryptophan, with palmitic acid attached. It is built to mimic the active part of alpha-MSH, the melanocyte-stimulating hormone, and to bind the MC1-R receptor on the melanocyte. That receptor is part of the natural pigment pathway. The peptide is also studied for catalase, the enzyme that helps handle hydrogen peroxide in the bulb. Greyverse is described as acting on grey hair toward the person’s natural color. It is not a dye, and it is not meant to darken hair that already has its full natural pigment.</p>
+        </article>
+        <article class="science-card">
+          <h3>Hyanutra: two weights of hyaluronic acid, plus rice ferment</h3>
+          <p>Hyanutra combines sodium hyaluronate, hydrolyzed sodium hyaluronate, and rice ferment filtrate. Hyaluronic acid holds water. The two weights do different jobs. Higher-weight hyaluronic acid stays more on the surface, forms a light film, lubricates the hair, and helps reduce combing friction. Hydrolyzed, lower-weight hyaluronic acid is smaller. The literature shows that smaller hyaluronic acid can move into the hair, including toward the cortex, while larger hyaluronic acid stays nearer the surface.</p>
+          <p>Inside the hair, that water-holding helps the hair keep moisture and resist the dryness that leads to frizz and breakage. Rice ferment filtrate brings amino acids and other nutrients used to nourish the hair and scalp. This is why the serum can care for the scalp and still help the hair feel smoother and less prone to breakage.</p>
+        </article>
+        <article class="science-card">
+          <h3>caffeine liposomes</h3>
+          <p>Caffeine is a familiar scalp and hair ingredient. It is used to revitalize the look and feel of the scalp and hair, and it is rich in antioxidant activity that helps protect against oxidative stress. Free caffeine still has to cross the scalp barrier. In this formula, caffeine is held in a phospholipid liposome, so the delivery system and the caffeine travel together. The suggested cosmetic uses for this caffeine liposome are revitalizing and conditioning care for skin, scalp, and hair.</p>
+        </article>
+        <article class="science-card">
+          <h3>lecithin, Lysofix, and the glycols</h3>
+          <p>Lecithin is the phospholipid source for the liposomes. Sunflower lecithin is rich in phosphatidylcholine, a skin-identical lipid used to support the scalp barrier and help hair feel more flexible.</p>
+          <p>Lysofix Liquid is glycerin and glycine soja, or soybean, seed extract. It is made of lysophospholipids, lecithin-like molecules with one tail. Those molecules form small micelles, help the water formula spread, and leave a silky, non-tacky feel. In hair care, the literature describes support for hair integrity, easier combing, and a revitalized feel.</p>
+          <p>Pentylene glycol, caprylyl glycol, propanediol, and ethylhexylglycerin are the Lincoserve system. They condition the skin and hair, help hold moisture, and keep the water-based serum stable without phenoxyethanol, parabens, formaldehyde, or isothiazolinones. Butylene glycol and glycerin help the serum spread and stay in contact with the scalp. Dextran is part of the Capixyl complex. Sodium metabisulfite helps keep the formula stable.</p>
+        </article>
       </div>
       <div class="ingredients">
         <article class="ingredient">
-          <h3>Peptides</h3>
-          <p>Short chains of amino acids. This serum is formulated with peptides for healthier, fuller-looking hair.</p>
+          <h3>Capixyl</h3>
+          <p>The peptide acetyl tetrapeptide-3, lysine-glycine-histidine-lysine, plus red clover. The peptide supports collagen, laminin, and the other matrix proteins that help anchor hair in the scalp.</p>
         </article>
         <article class="ingredient">
-          <h3>Caffeine</h3>
-          <p>A scalp-care ingredient included to revitalize the look and feel of your scalp and hair.</p>
+          <h3>Redensyl</h3>
+          <p>Larch DHQG, green tea EGCG2, glycine, and zinc. Follicle-environment care, scalp comfort, and hair proteins.</p>
+        </article>
+        <article class="ingredient">
+          <h3>Greyverse</h3>
+          <p>Palmitoyl tetrapeptide-20 amide. A biomimetic peptide used to support melanin, the pigment that gives hair its color.</p>
+        </article>
+        <article class="ingredient">
+          <h3>Caffeine liposomes</h3>
+          <p>Caffeine held in phospholipids, used to revitalize the look and feel of the scalp and hair and to help the caffeine meet the skin.</p>
         </article>
         <article class="ingredient">
           <h3>Two forms of hyaluronic acid</h3>
-          <p>Sodium hyaluronate and hydrolyzed sodium hyaluronate are forms of a popular skincare ingredient that helps hold moisture.</p>
+          <p>Sodium hyaluronate smooths and lubricates the hair surface. Hydrolyzed sodium hyaluronate can move into the hair and help hold water there.</p>
         </article>
         <article class="ingredient">
-          <h3>Green tea and larch</h3>
-          <p>Plant extracts that, together with zinc and glycine, are included for everyday scalp care.</p>
+          <h3>Lecithin and Lysofix</h3>
+          <p>Phospholipids for liposome delivery, plus soybean lysophospholipids that help the serum spread and leave a silky feel.</p>
         </article>
       </div>
       <div class="full-list">
@@ -362,12 +434,32 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <p>Directly on your scalp. Part your hair, apply 1 to 2 droppers, and massage gently with your fingertips.</p>
         </details>
         <details>
+          <summary>How does it reach the scalp?</summary>
+          <p>It is applied to the scalp and left on. Lecithin and phospholipids form liposomes that help carry the actives toward the scalp. Glycols help the serum spread across the skin and around each hair, so the leave-in formula stays in contact with the scalp.</p>
+        </details>
+        <details>
           <summary>Do I need to rinse it out?</summary>
           <p>No. It's a leave-in serum. Massage it in and leave it on.</p>
         </details>
         <details>
           <summary>How often should I use it?</summary>
           <p>Once a day. Use it consistently for best results.</p>
+        </details>
+        <details>
+          <summary>What peptides are in the serum?</summary>
+          <p>Two. Acetyl tetrapeptide-3 is the Capixyl peptide, made of lysine, glycine, histidine, and lysine, and it supports hair anchoring. Palmitoyl tetrapeptide-20 amide is the Greyverse peptide, made of histidine, phenylalanine, arginine, and tryptophan, and it supports hair pigment. Glycine is also in the serum, but glycine is one amino acid, not a peptide.</p>
+        </details>
+        <details>
+          <summary>What does Capixyl do?</summary>
+          <p>Capixyl is the peptide acetyl tetrapeptide-3 plus red clover extract. The peptide is lysine, glycine, histidine, and lysine. It is included to support the collagen and laminin proteins that help anchor hair in the scalp. The red clover supports a calmer scalp around the follicle.</p>
+        </details>
+        <details>
+          <summary>What does Redensyl do?</summary>
+          <p>Redensyl is larch extract, green tea extract, glycine, and zinc. It is included for the follicle environment, scalp comfort, and hair that looks stronger.</p>
+        </details>
+        <details>
+          <summary>What does Greyverse do?</summary>
+          <p>Greyverse is palmitoyl tetrapeptide-20 amide. It is included to support the natural pigment process in the hair bulb, where melanin gives hair its color. It is not a dye.</p>
         </details>
         <details>
           <summary>Is it a treatment for hair loss?</summary>

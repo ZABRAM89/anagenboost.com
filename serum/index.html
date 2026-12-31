@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hair Density Serum | anagen boost™</title>
-<meta name="description" content="Hair Density Serum. Multi-Active Scalp Care. A water-based daily serum launching Spring 2027. Join the anagen boost waitlist.">
+<meta name="description" content="Hair Density Serum. Multi-Active Scalp Care. A water-based leave-in scalp serum with peptides, Capixyl, and Redensyl. Launching Spring 2027.">
 <link rel="canonical" href="https://anagenboost.com/serum/">
 <meta property="og:title" content="Hair Density Serum | anagen boost™">
 <meta property="og:description" content="a little more care for your hair, starting at your scalp. Launching Spring 2027.">
@@ -92,11 +92,10 @@ p{margin:0 0 16px}
 .launch{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .summary-title{font:400 clamp(22px,3.4vw,30px)/1.2 'Times New Roman',Times,serif;margin:0 0 12px}
 .highlights{
-  display:flex;flex-wrap:wrap;gap:8px 0;margin:22px 0 26px;padding:0;list-style:none;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:22px 0 26px;padding:0;list-style:none;
   font-size:13px;letter-spacing:.04em;
 }
-.highlights li{padding:0 12px;border-left:1px solid var(--gold);white-space:nowrap}
-.highlights li:first-child{padding-left:0;border-left:0}
+.highlights li{padding:0 0 0 12px;border-left:1px solid var(--gold)}
 .waitlist-note{margin:12px 0 0;font-size:14px;color:var(--muted)}
 form.waitlist-form{
   display:flex;align-items:center;gap:8px;width:min(100%,490px);
@@ -138,6 +137,17 @@ button span{font-size:20px;line-height:1}
 .ritual-media img{width:100%;height:100%;object-fit:cover;object-position:68% 32%}
 .ingredients{display:grid;gap:24px;margin-bottom:36px}
 .ingredient{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.science{
+  display:grid;gap:22px;margin:0 0 36px;
+}
+.science-card{
+  background:var(--cream);border:1px solid var(--line);padding:22px 20px;
+}
+.science-card p:last-child,.science-card ul{margin-bottom:0}
+.science-card ul{
+  margin:0;padding-left:18px;color:var(--muted);
+}
+.science-card li{margin:0 0 8px}
 .full-list{
   background:var(--cream);border:1px solid var(--line);padding:22px 20px;margin:0 0 16px;
 }
@@ -181,6 +191,7 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
   .benefits{grid-template-columns:1fr 1fr;gap:36px 40px}
   .steps{grid-template-columns:repeat(3,1fr);gap:28px}
   .step{grid-template-columns:1fr;border-top:0;border-bottom:0;padding:0}
+  .science{grid-template-columns:1fr 1fr;gap:24px}
   .ingredients{grid-template-columns:1fr 1fr;gap:28px 40px}
   .ingredient{border-bottom:0;padding-bottom:0}
   .section{padding:88px 0}
@@ -215,12 +226,12 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="launch">Launching Spring 2027</div>
         </div>
         <p class="summary-title">a little more care for your hair, starting at your scalp.</p>
-        <p class="lede">A water-based daily serum formulated with peptides, caffeine, and two forms of hyaluronic acid. It supports fuller, thicker, healthier-looking hair and helps reduce breakage.</p>
+        <p class="lede">A water-based daily serum applied to the scalp, not the lengths. It is formulated with amino-acid peptides, Capixyl, Redensyl, caffeine, and two forms of hyaluronic acid. The leave-in formula is made to stay in contact with scalp skin, where hair is held. It supports fuller, thicker, healthier-looking hair and helps reduce breakage.</p>
         <ul class="highlights">
           <li>Fuller-looking hair</li>
+          <li>Supports hair anchoring</li>
           <li>Hydrated-feeling scalp</li>
-          <li>Helps reduce breakage</li>
-          <li>No rinsing</li>
+          <li>Leave-in scalp contact</li>
         </ul>
         <form class="waitlist-form" method="post">
           <input maxlength="254" required type="email" autocomplete="email" aria-label="Email address" placeholder="Email address">
@@ -244,28 +255,28 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 20c0-6 1.5-10 4-14 2.5 4 4 8 4 14"/><path d="M6 20c.4-4 1.4-7.2 3-10"/><path d="M18 20c-.4-4-1.4-7.2-3-10"/></svg></div>
           <div>
             <h3>fuller-looking hair</h3>
-            <p>Formulated with peptides and red clover extract for hair that looks fuller and thicker.</p>
+            <p>Capixyl, a complex of the peptide acetyl tetrapeptide-3 and red clover extract, supports the scalp proteins that help hair stay anchored, for hair that looks fuller and thicker.</p>
           </div>
         </article>
         <article class="benefit">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3.5 4.2 6 7.4 6 10.2A6 6 0 1 1 6 13.2C6 10.4 8.5 7.2 12 3z"/></svg></div>
           <div>
             <h3>a hydrated, comfortable scalp</h3>
-            <p>Glycerin and two forms of hyaluronic acid help moisturize the scalp.</p>
+            <p>Glycerin, sodium hyaluronate, and hydrolyzed sodium hyaluronate help hold water on the scalp, so the skin feels moisturized and comfortable.</p>
           </div>
         </article>
         <article class="benefit">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16"/><path d="M8 8c2 1.2 6 1.2 8 0"/><path d="M7 16c2.4-1.4 7.6-1.4 10 0"/></svg></div>
           <div>
             <h3>care against breakage</h3>
-            <p>Hyaluronate and rice ferment help hair feel smoother and more flexible, supporting care that helps reduce breakage.</p>
+            <p>Hyaluronate, rice ferment, glycine, and zinc help hair feel smoother and more flexible, supporting care that helps reduce breakage.</p>
           </div>
         </article>
         <article class="benefit">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
           <div>
             <h3>an easy everyday step</h3>
-            <p>Apply once a day and leave it in. No extra rinse to work into your routine.</p>
+            <p>Apply once a day to the scalp and leave it in. No rinse, so the serum keeps contact with the skin.</p>
           </div>
         </article>
       </div>
@@ -290,14 +301,14 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="num">02</div>
           <div>
             <h3>apply</h3>
-            <p>Use the dropper to apply 1 to 2 droppers directly to your scalp.</p>
+            <p>Use the dropper to apply 1 to 2 droppers directly to your scalp, where the hair meets the skin.</p>
           </div>
         </article>
         <article class="step">
           <div class="num">03</div>
           <div>
             <h3>massage and leave in</h3>
-            <p>Gently massage the serum into areas of concern. Don't rinse. Repeat daily.</p>
+            <p>Gently massage so the serum spreads across the scalp and around the hair. Don't rinse. Repeat daily.</p>
           </div>
         </article>
       </div>
@@ -313,22 +324,56 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
         <p class="kicker">Inside the bottle</p>
         <h2>your ingredients, explained simply.</h2>
       </div>
+      <div class="science">
+        <article class="science-card">
+          <h3>how it meets the scalp</h3>
+          <p>Your scalp is skin, with a surface barrier and openings where each hair leaves the follicle. This serum is made for that skin. It is water-based, applied with a dropper, and left on.</p>
+          <p>Glycerin, butylene glycol, pentylene glycol, and propanediol help the serum spread and stay wet on the scalp instead of sitting only on the hair. Massage moves it across the skin and around the base of each hair. Because it is not rinsed off, those water-soluble ingredients keep contact with the scalp.</p>
+        </article>
+        <article class="science-card">
+          <h3>amino acids and peptides</h3>
+          <p>Amino acids are the small units that build proteins. Hair itself is mostly keratin, a protein. Peptides are short chains of amino acids, small enough to use in a leave-in scalp serum.</p>
+          <ul>
+            <li>Acetyl tetrapeptide-3 is a four-amino-acid peptide used in Capixyl.</li>
+            <li>Palmitoyl tetrapeptide-20 amide is a second peptide in the formula, included for hair that looks cared for.</li>
+            <li>Glycine is a single amino acid, used with Redensyl and found in hair proteins.</li>
+          </ul>
+        </article>
+        <article class="science-card">
+          <h3>how hair is anchored</h3>
+          <p>Each hair sits in a follicle. Around that follicle is a supporting mesh of proteins, including collagen and laminin. Those proteins help hold the hair in the scalp. When that support is well kept, hair looks fuller and better held.</p>
+          <p>Capixyl is included for that anchoring support. Acetyl tetrapeptide-3 is used to support the proteins around the follicle. Red clover flower extract is the plant half of the same complex.</p>
+        </article>
+        <article class="science-card">
+          <h3>Capixyl and Redensyl</h3>
+          <p>Capixyl is the name for acetyl tetrapeptide-3 with Trifolium Pratense (Clover) Flower Extract. Its role in this serum is scalp support around the follicle, where hair is anchored.</p>
+          <p>Redensyl is the name for larch wood extract, green tea leaf extract, glycine, and zinc. Larch and green tea are the plant extracts. Glycine is the amino acid. Zinc is included for hair that looks stronger. Together they are used for everyday scalp care and hair that looks denser and healthier.</p>
+        </article>
+      </div>
       <div class="ingredients">
         <article class="ingredient">
-          <h3>Peptides</h3>
-          <p>Short chains of amino acids. This serum is formulated with peptides for healthier, fuller-looking hair.</p>
+          <h3>Capixyl</h3>
+          <p>Acetyl tetrapeptide-3 and red clover flower extract. A peptide-and-plant complex used to support the proteins that help anchor hair in the scalp.</p>
+        </article>
+        <article class="ingredient">
+          <h3>Redensyl</h3>
+          <p>Larch wood extract, green tea leaf extract, glycine, and zinc. Plant extracts plus an amino acid and zinc, included for scalp care and stronger-looking hair.</p>
+        </article>
+        <article class="ingredient">
+          <h3>Peptides and amino acids</h3>
+          <p>Short chains of amino acids, plus glycine. This serum uses them for healthier, fuller-looking hair and for the proteins that support the hair and scalp.</p>
         </article>
         <article class="ingredient">
           <h3>Caffeine</h3>
-          <p>A scalp-care ingredient included to revitalize the look and feel of your scalp and hair.</p>
+          <p>A water-soluble scalp-care ingredient. In a leave-in serum it stays on the scalp and is included to revitalize the look and feel of the scalp and hair.</p>
         </article>
         <article class="ingredient">
           <h3>Two forms of hyaluronic acid</h3>
-          <p>Sodium hyaluronate and hydrolyzed sodium hyaluronate are forms of a popular skincare ingredient that helps hold moisture.</p>
+          <p>Sodium hyaluronate is the standard form. Hydrolyzed sodium hyaluronate is a smaller form of the same moisture-holding ingredient. Both help the scalp feel hydrated.</p>
         </article>
         <article class="ingredient">
-          <h3>Green tea and larch</h3>
-          <p>Plant extracts that, together with zinc and glycine, are included for everyday scalp care.</p>
+          <h3>Glycols and glycerin</h3>
+          <p>Glycerin, butylene glycol, pentylene glycol, and propanediol help the water-based serum spread on the scalp and keep the leave-in formula in contact with the skin.</p>
         </article>
       </div>
       <div class="full-list">
@@ -360,6 +405,10 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
         <details>
           <summary>Where do I put it?</summary>
           <p>Directly on your scalp. Part your hair, apply 1 to 2 droppers, and massage gently with your fingertips.</p>
+        </details>
+        <details>
+          <summary>How does it reach the scalp?</summary>
+          <p>It is applied to the scalp and left on. The water base and glycols help the serum spread across the skin and around each hair, so the leave-in formula stays in contact with the scalp.</p>
         </details>
         <details>
           <summary>Do I need to rinse it out?</summary>

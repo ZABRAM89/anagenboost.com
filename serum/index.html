@@ -200,6 +200,23 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
+
+[hidden]{display:none!important}
+.launch,.kicker{color:#795c26}
+#purchase{scroll-margin-top:100px}
+.order,.order label,.action{display:flex;align-items:center;justify-content:center;gap:10px}
+.order label{padding-left:12px;border:1px solid var(--line)}
+.order select{height:50px;padding:0 8px;background:transparent;color:inherit;border:0;font:inherit}
+.action,.waitlist-form button{background:var(--emerald);color:var(--cream);min-height:52px;padding:0 18px;justify-content:center;text-decoration:none;flex:1}
+.action{max-width:490px}
+#purchase p,.waitlist-note{margin:10px 0 26px;font-size:14px}
+form.waitlist-form{border:0;padding:0}
+.waitlist-form input{border-bottom:1px solid var(--emerald);min-height:52px;flex:1.25}
+@media(max-width:759px),(min-width:760px) and (max-width:940px){
+  form.waitlist-form{flex-direction:column;align-items:stretch}
+  .hero-media{aspect-ratio:auto;height:44svh;max-height:44svh;justify-self:center;width:100%}
+  .hero-media img{object-fit:contain}
+}
 </style>
 </head>
 <body>
@@ -225,6 +242,24 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <div class="price">$85</div>
           <div class="launch">Launching Spring 2027</div>
         </div>
+        <div id="purchase" hidden>
+          <div class="order">
+            <label>Qty
+              <select aria-label="Quantity in bottles">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+              </select>
+            </label>
+            <a class="action"></a>
+          </div>
+          <p class="muted">Shipping and taxes calculated at checkout.</p>
+        </div>
+        <form class="waitlist-form" method="post">
+          <input maxlength="254" required type="email" autocomplete="email" aria-label="Email address" placeholder="Email address">
+          <button type="submit">join the waitlist <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="status" role="status"></p>
+        <p class="waitlist-note">We’ll email you when the serum is available.</p>
+        <noscript>Email <a href="mailto:admin@anagenboost.com?subject=Join%20the%20waitlist">admin@anagenboost.com</a> to join the waitlist.</noscript>
         <p class="summary-title">a little more care for your hair, starting at your scalp.</p>
         <p class="lede">A water-based daily serum applied to the scalp, not the lengths. Lecithin and phospholipids form liposomes that carry caffeine and other actives toward the scalp. Capixyl supports the proteins that help anchor hair. Redensyl brings larch, green tea, glycine, and zinc. Greyverse is the peptide used for hair pigment. Two forms of hyaluronic acid help hold water in the hair and on the scalp. It supports fuller, thicker, healthier-looking hair and helps reduce breakage.</p>
         <ul class="highlights">
@@ -233,13 +268,7 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <li>Care for grey hair</li>
           <li>Liposome scalp delivery</li>
         </ul>
-        <form class="waitlist-form" method="post">
-          <input maxlength="254" required type="email" autocomplete="email" aria-label="Email address" placeholder="Email address">
-          <button type="submit">join the waitlist <span aria-hidden="true">→</span></button>
-        </form>
-        <p class="status" role="status"></p>
-        <p class="waitlist-note">Be the first to know when our serum launches.</p>
-        <noscript>Email <a href="mailto:admin@anagenboost.com?subject=Join%20the%20waitlist">admin@anagenboost.com</a> to join the waitlist.</noscript>
+
       </div>
     </div>
   </section>
@@ -469,7 +498,7 @@ details p{padding:0 28px 20px 0;color:var(--muted);max-width:46em}
           <summary>What if my scalp gets irritated?</summary>
           <p>Stop using the serum. If you have a sensitive scalp, try a small amount on a patch of skin before your first use.</p>
         </details>
-        <details>
+        <details class="availability">
           <summary>When can I buy it?</summary>
           <p>Hair Density Serum launches in Spring 2027. Join the waitlist to be the first to know.</p>
         </details>
@@ -535,5 +564,6 @@ document.querySelectorAll(".waitlist-form").forEach(form => {
   });
 });
 </script>
+<script src="shop.js"></script>
 </body>
 </html>
